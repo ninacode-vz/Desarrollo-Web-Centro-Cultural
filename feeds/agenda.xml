@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Agenda Cultural Batoi</title>
+        <link>http://127.0.0.1:5500/agenda.html</link>
+        <description>Consulta las actividades y talleres del Centro Cultural Batoi.</description>
+        <language>es</language>
+
+        <item>
+            <title>Taller de CSS</title>
+            <link>http://127.0.0.1:5500/agenda.html#taller-css</link>
+            <guid isPermaLink="false">taller-css</guid>
+            <pubDate>Sat, 12 Dec 2026 17:00:00 +0100</pubDate>
+            <description>Fecha y hora: 20 de enero de 2026, de 08:00 a 10:00 h. Aprende a crear
+                diseños atractivos y adaptables utilizando hojas de estilo CSS.</description>
+        </item>
+
+        <item>
+            <title>Diseño accesible</title>
+            <link>http://127.0.0.1:5500/agenda.html#diseno-accesible</link>
+            <guid isPermaLink="false">diseno-accesible</guid>
+            <pubDate>Sat, 12 Dec 2026 17:00:00 +0100</pubDate>
+            <description>Fecha y hora: 23 de enero de 2026, de 11:00 a 13:00 h. Aprende a mejorar la
+                accesibilidad y usabilidad web.</description>
+        </item>
+
+        <item>
+            <title>Desarrollo Web</title>
+            <link>http://127.0.0.1:5500/agenda.html#desarrollo-web</link>
+            <guid isPermaLink="false">desarrollo-web</guid>
+            <pubDate>Sat, 12 Dec 2026 17:00:00 +0100</pubDate>
+            <description>Fecha y hora: 25 de enero de 2026, de 14:00 a 17:00 h. Aprende a crear,
+                diseñar y publicar páginas web.</description>
+        </item>
+
+        <item>
+            <title>Taller de HTML</title>
+            <link>http://127.0.0.1:5500/agenda.html#taller-html</link>
+            <guid isPermaLink="false">taller-html</guid>
+            <pubDate>Sat, 12 Dec 2026 17:00:00 +0100</pubDate>
+            <description>Fecha y hora: 1 de febrero de 2026, de 09:00 a 11:00 h. Descubre cómo
+                estructurar páginas mediante HTML.</description>
+        </item>
+
+        <item>
+            <title>Introducción a JavaScript</title>
+            <link>http://127.0.0.1:5500/agenda.html#javascript</link>
+            <guid isPermaLink="false">javascript</guid>
+            <pubDate>Sat, 12 Dec 2026 17:00:00 +0100</pubDate>
+            <description>Fecha y hora: 5 de febrero de 2026, de 11:30 a 13:30 h. Conoce los
+                fundamentos de la programación interactiva.</description>
+        </item>
+
+        <item>
+            <title>Taller de Responsive</title>
+            <link>http://127.0.0.1:5500/agenda.html#responsive</link>
+            <guid isPermaLink="false">responsive</guid>
+            <pubDate>Sat, 12 Dec 2026 17:00:00 +0100</pubDate>
+            <description>Fecha y hora: 10 de febrero de 2026, de 17:00 a 19:00 h. Aprende a adaptar
+                páginas web a diferentes dispositivos.</description>
+        </item>
+    </channel>
+</rss>

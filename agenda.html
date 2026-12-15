@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Consulta las Actividades del Centro Cultural de Batoi">
+    <title>Centro Cultural de Batoi · Agenda</title>
+    <link rel="stylesheet" href="assets/css/estilos.css">
+    <link rel="alternate" type="application/rss+xml" title="Agenda Abierta en RSS" href="feeds/agenda.xml">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">Centro Cultural de Batoi</a>
+        <nav aria-label="Principal">
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="agenda.html" aria-current="page">Agenda</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Agenda</h1>
+
+        <section aria-labelledby="titulo-actividades">
+            <h2 id="titulo-actividades">Actividades programadas</h2>
+            <div class="lista-tarjetas">
+                <article class="tarjeta" id="taller-css">
+                    <h3>Taller de CSS</h3>
+                    <p><time datetime="2026-01-20T08:00">20 de enero de 2026, 08:00 h</time></p>
+                    <p>Diseños para crear páginas atractivas y adaptables.</p>
+                    <a class="btn btn-primario" href="contacto.html">Inscribirme</a>
+                </article>
+                <article class="tarjeta" id="diseno-accesible">
+                    <h3>Diseño accesible</h3>
+                    <p><time datetime="2026-01-23T11:00">23 de enero de 2026, 11:00 h</time></p>
+                    <p>Aprende a mejorar la accesibilidad y usabilidad web.</p>
+                    <a class="btn btn-primario" href="contacto.html">Inscribirme</a>
+                </article>
+                <article class="tarjeta" id="desarrollo-web">
+                    <h3>Desarrollo Web</h3>
+                    <p><time datetime="2026-01-25T14:00">25 de enero de 2026, 14:00 h</time></p>
+                    <p>Aprende a crear, diseñar y publicar páginas web.</p>
+                    <a class="btn btn-primario" href="contacto.html">Inscribirme</a>
+                </article>
+                <article class="tarjeta" id="taller-html">
+                    <h2>Taller de HTML</h2>
+                    <p><time datetime="2026-02-01T09:00">1 de febrero de 2026, 09:00 h</time></p>
+                    <p>Descubre cómo estructurar páginas mediante HTML.</p>
+                    <a class="btn btn-primario" href="contacto.html">Inscribirme</a>
+                </article>
+                <article class="tarjeta" id="javascript">
+                    <h2>Introducción a JavaScript</h2>
+                    <p><time datetime="2026-02-05T11:30">5 de febrero de 2026, 11:30 h</time></p>
+                    <p>Conoce los fundamentos de la programación interactiva.</p>
+                    <a class="btn btn-primario" href="contacto.html">Inscribirme</a>
+                </article>
+                <article class="tarjeta" id="responsive">
+                    <h2>Diseño Responsive</h2>
+                    <p><time datetime="2026-02-10T17:00">10 de febrero de 2026, 17:00 h</time></p>
+                    <p>Aprende a adaptar páginas web a diferentes dispositivos.</p>
+                    <a class="btn btn-primario" href="contacto.html">Inscribirme</a>
+                </article>
+            </div>
+        </section>
+
+        <div class="tabla-responsive" tabindex="0">
+            <table>
+                <caption id="titulo-horarios">
+                    Calendario de actividades · Centro Cultural de Batoi
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Actividad</th>
+                        <th scope="col">Fecha</th>
+                        <th scope="col">Horario</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Taller de CSS</td>
+                        <td><time datetime="2026-01-20">20/01/2026</time></td>
+                        <td>8:00 - 10:00</td>
+                    </tr>
+                    <tr>
+                        <td>Diseño accesible</td>
+                        <td><time datetime="2026-01-23">23/01/2026</time></td>
+                        <td>11:00 - 13:00</td>
+                    </tr>
+                    <tr>
+                        <td>Desarrollo Web</td>
+                        <td><time datetime="2026-01-25">25/01/2026</time></td>
+                        <td>14:00 - 17:00</td>
+                    </tr>
+                    <tr>
+                        <td>Taller de HTML</td>
+                        <td><time datetime="2026-02-01">01/02/2026</time></td>
+                        <td>09:00 - 11:00</td>
+                    </tr>
+                    <tr>
+                        <td>Introducción a JavaScript</td>
+                        <td><time datetime="2026-02-05">05/02/2026</time></td>
+                        <td>11:30 - 13:30</td>
+                    </tr>
+                    <tr>
+                        <td>Diseño Responsive</td>
+                        <td><time datetime="2026-02-10">10/02/2026</time></td>
+                        <td>17:00 - 19:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <footer>
+        <p>Proyecto académico · 2026</p>
+    </footer>
+</body>
+
+</html>
